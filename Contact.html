@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Bachelor CDA Scholia</title>
+    <link rel="stylesheet" href="Style/Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="Index.html" class="nav-logo">CDA · SCHOLIA</a>
+            <ul>
+                <li><a href="Index.html">Accueil</a></li>
+                <li><a href="Presentation.html">Présentation</a></li>
+                <li><a href="Promo.html">Promo</a></li>
+                <li><a href="Contact.html" class="active">Contact</a></li>
+                <li><a href="Administration.html">Administration</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="page-banner">
+            <h1>Contactez-nous</h1>
+            <p>Une question sur la formation ? On vous répond avec plaisir.</p>
+        </div>
+
+        <section class="section" style="max-width: 680px;">
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="sujet">Sujet</label>
+                    <select id="sujet" name="sujet">
+                        <option value="">Choisir un sujet...</option>
+                        <option value="inscription">Inscription à la formation</option>
+                        <option value="partenariat">Partenariat entreprise</option>
+                        <option value="info">Demande d'information</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    Envoyer le message ✉️
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">CDA · SCHOLIA</div>
+                <p>Bachelor Concepteur Développeur d'Applications — École supérieure de commerce & d'informatique de Scholia.</p>
+            </div>
+            <div class="footer-col">
+               
+            </div>
+            <div class="footer-col">
+            
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/@scholiafr" class="social-link tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.facebook.com/scholiafr" class="social-link facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/scholiafr/" class="social-link instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://fr.linkedin.com/company/scholiafr" class="social-link linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span>Bachelor CDA</span> — Scholia. Tous droits réservés.</p>
+            
+        </div>
+    </footer>
+
+</body>
+</html>
